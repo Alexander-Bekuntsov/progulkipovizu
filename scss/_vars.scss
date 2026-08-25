@@ -1,0 +1,10 @@
+:root {
+  --color-black: #041e3f;
+  --color-royal: #4169e1;
+  --color-golden: #fae3a8;
+  --header-active-height: 64px;
+  --section-screen-height: calc(100dvh - var(--header-active-height));
+
+  --font-family: "Inter", sans-serif;
+  --second-family: "Manrope", sans-serif;
+}
